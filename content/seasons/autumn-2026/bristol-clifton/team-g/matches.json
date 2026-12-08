@@ -615,8 +615,44 @@
     "date": "2026-12-15",
     "time": "19:30",
     "status": "scheduled",
-    "availability": [],
-    "settled": false,
+    "availability": [
+      {
+        "playerId": "bristol-clifton/niall-twomey",
+        "reply": "yes",
+        "at": "2026-11-29"
+      },
+      {
+        "playerId": "bristol-clifton/max-pester",
+        "reply": "yes",
+        "at": "2026-11-29"
+      },
+      {
+        "playerId": "bristol-clifton/stephen-hinde",
+        "reply": "yes",
+        "at": "2026-11-29"
+      },
+      {
+        "playerId": "bristol-clifton/mark-green",
+        "reply": "yes",
+        "at": "2026-11-29"
+      },
+      {
+        "playerId": "bristol-clifton/theo-wright",
+        "reply": "yes",
+        "at": "2026-11-29"
+      },
+      {
+        "playerId": "bristol-clifton/lorenzo-milleri",
+        "reply": "yes",
+        "at": "2026-11-29"
+      },
+      {
+        "playerId": "bristol-clifton/alex-zervudachi",
+        "reply": "yes",
+        "at": "2026-11-29"
+      }
+    ],
+    "settled": true,
     "recordUrl": "https://lms.englishchess.org.uk/lms/fixture/155417",
     "result": null
   }
