@@ -614,7 +614,7 @@
     "home": true,
     "date": "2026-12-15",
     "time": "19:30",
-    "status": "scheduled",
+    "status": "played",
     "availability": [
       {
         "playerId": "bristol-clifton/niall-twomey",
@@ -654,6 +654,127 @@
     ],
     "settled": true,
     "recordUrl": "https://lms.englishchess.org.uk/lms/fixture/155417",
+    "result": {
+      "ourScore": 3.5,
+      "theirScore": 0.5,
+      "games": [
+        {
+          "board": 1,
+          "playerId": "bristol-clifton/theo-wright",
+          "opponentId": "hanham-folk-centre/jim-rowlands",
+          "colour": "black",
+          "result": "draw",
+          "pgn": null
+        },
+        {
+          "board": 2,
+          "playerId": "bristol-clifton/alex-zervudachi",
+          "opponentId": "hanham-folk-centre/adrian-catchpole",
+          "colour": "white",
+          "result": "win",
+          "pgn": null
+        },
+        {
+          "board": 3,
+          "playerId": "bristol-clifton/lorenzo-milleri",
+          "opponentId": "hanham-folk-centre/luke-coles",
+          "colour": "black",
+          "result": "win",
+          "pgn": null
+        },
+        {
+          "board": 4,
+          "playerId": "bristol-clifton/mark-green",
+          "opponentId": "hanham-folk-centre/roger-coles",
+          "colour": "white",
+          "result": "win",
+          "pgn": null
+        }
+      ]
+    }
+  },
+  {
+    "number": 8,
+    "opponentTeamId": "south-bristol/team-e",
+    "home": true,
+    "date": "2027-01-12",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
+    "result": null
+  },
+  {
+    "number": 9,
+    "opponentTeamId": "harambee/team-a",
+    "home": false,
+    "date": "2027-01-28",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
+    "result": null
+  },
+  {
+    "number": 10,
+    "opponentTeamId": "bristol-grendel/team-c",
+    "home": true,
+    "date": "2027-02-23",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
+    "result": null
+  },
+  {
+    "number": 11,
+    "opponentTeamId": "hanham-folk-centre/team-b",
+    "home": false,
+    "date": "2027-03-09",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
+    "result": null
+  },
+  {
+    "number": 12,
+    "opponentTeamId": "uwe/team-b",
+    "home": true,
+    "date": "2027-03-16",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
+    "result": null
+  },
+  {
+    "number": 13,
+    "opponentTeamId": "south-bristol/team-d",
+    "home": false,
+    "date": "2027-04-28",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
+    "result": null
+  },
+  {
+    "number": 14,
+    "opponentTeamId": "downend-fishponds/team-f",
+    "home": false,
+    "date": "2027-05-05",
+    "time": "19:30",
+    "status": "scheduled",
+    "availability": [],
+    "settled": false,
+    "recordUrl": null,
     "result": null
   }
 ]

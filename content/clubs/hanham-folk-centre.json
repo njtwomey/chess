@@ -13,5 +13,58 @@
     "lon": -2.51485,
     "note": "Play is in the Somerset Room, with ample free parking. The club is registered with the league as Hanham Folk Centre but calls itself Hanham Chess Club."
   },
-  "players": []
+  "players": [
+    {
+      "playerId": "jim-rowlands",
+      "name": "Jim Rowlands",
+      "fullName": null,
+      "ratings": [
+        {
+          "date": "2026-12-15",
+          "rating": 1431,
+          "source": "ecf"
+        }
+      ],
+      "codes": []
+    },
+    {
+      "playerId": "adrian-catchpole",
+      "name": "Adrian Catchpole",
+      "fullName": null,
+      "ratings": [
+        {
+          "date": "2026-12-15",
+          "rating": 1389,
+          "source": "ecf"
+        }
+      ],
+      "codes": []
+    },
+    {
+      "playerId": "luke-coles",
+      "name": "Luke Coles",
+      "fullName": null,
+      "ratings": [
+        {
+          "date": "2026-12-15",
+          "rating": 1279,
+          "source": "ecf"
+        }
+      ],
+      "codes": []
+    },
+    {
+      "playerId": "roger-coles",
+      "name": "Roger Coles",
+      "fullName": null,
+      "ratings": [
+        {
+          "date": "2026-12-15",
+          "rating": 1127,
+          "source": "ecf"
+        }
+      ],
+      "codes": []
+    }
+  ]
 }

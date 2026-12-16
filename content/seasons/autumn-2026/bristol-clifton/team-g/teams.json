@@ -124,7 +124,20 @@
     "links": {
       "fixtures": null
     },
-    "players": []
+    "players": [
+      {
+        "playerId": "jim-rowlands"
+      },
+      {
+        "playerId": "adrian-catchpole"
+      },
+      {
+        "playerId": "luke-coles"
+      },
+      {
+        "playerId": "roger-coles"
+      }
+    ]
   },
   {
     "clubId": "horfield-redland",
@@ -196,6 +209,15 @@
     "clubId": "uwe",
     "teamId": "b",
     "name": "UWE B",
+    "links": {
+      "fixtures": null
+    },
+    "players": []
+  },
+  {
+    "clubId": "harambee",
+    "teamId": "a",
+    "name": "Harambee",
     "links": {
       "fixtures": null
     },

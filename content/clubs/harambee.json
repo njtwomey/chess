@@ -1,0 +1,17 @@
+{
+  "id": "harambee",
+  "name": "Harambee",
+  "links": {
+    "website": null
+  },
+  "venue": {
+    "name": "Malcolm X Centre",
+    "address": "141 City Road, St Paul's",
+    "postcode": "BS2 8YH",
+    "maps": null,
+    "lat": null,
+    "lon": null,
+    "note": "Charges apply in the Malcolm X Centre car park during the evening."
+  },
+  "players": []
+}
