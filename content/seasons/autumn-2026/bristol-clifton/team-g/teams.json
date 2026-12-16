@@ -212,7 +212,20 @@
     "links": {
       "fixtures": null
     },
-    "players": []
+    "players": [
+      {
+        "playerId": "theo-pritchard"
+      },
+      {
+        "playerId": "hugh-chalmers"
+      },
+      {
+        "playerId": "lia-hurrell"
+      },
+      {
+        "playerId": "parthib-mojumder"
+      }
+    ]
   },
   {
     "clubId": "harambee",

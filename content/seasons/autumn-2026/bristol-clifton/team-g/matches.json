@@ -551,7 +551,7 @@
     "home": false,
     "date": "2026-12-02",
     "time": "19:30",
-    "status": "scheduled",
+    "status": "played",
     "availability": [
       {
         "playerId": "bristol-clifton/niall-twomey",
@@ -606,7 +606,44 @@
     ],
     "settled": true,
     "recordUrl": "https://lms.englishchess.org.uk/lms/fixture/155394",
-    "result": null
+    "result": {
+      "ourScore": 1.5,
+      "theirScore": 2.5,
+      "games": [
+        {
+          "board": 1,
+          "playerId": "bristol-clifton/alex-zervudachi",
+          "opponentId": "uwe/theo-pritchard",
+          "colour": "white",
+          "result": "win",
+          "pgn": null
+        },
+        {
+          "board": 2,
+          "playerId": "bristol-clifton/alfred-holton-stoppani",
+          "opponentId": "uwe/hugh-chalmers",
+          "colour": "black",
+          "result": "loss",
+          "pgn": null
+        },
+        {
+          "board": 3,
+          "playerId": "bristol-clifton/stephen-hinde",
+          "opponentId": "uwe/lia-hurrell",
+          "colour": "white",
+          "result": "draw",
+          "pgn": null
+        },
+        {
+          "board": 4,
+          "playerId": "bristol-clifton/mukhtar-hasan",
+          "opponentId": "uwe/parthib-mojumder",
+          "colour": "black",
+          "result": "loss",
+          "pgn": null
+        }
+      ]
+    }
   },
   {
     "number": 7,
